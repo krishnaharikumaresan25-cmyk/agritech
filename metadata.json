@@ -1,0 +1,6 @@
+{
+  "name": "AgriLink",
+  "description": "Interactive 3D Agricultural Marketplace connecting Farmers & Buyers with 3D product viewing, interactive farm maps, role-based dashboards, analytics, and admin controls.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
